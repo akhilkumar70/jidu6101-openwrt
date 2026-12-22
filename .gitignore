@@ -1,0 +1,15 @@
+# upstream clone
+idu-unlock/
+
+# images
+*.ubi
+*.bin
+*.img
+
+# backups (140 MB, Release mein daalein)
+JIDU6101-*/
+
+# keys
+*.pem
+idu_rsa
+idu_rsa.pub
